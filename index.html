@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lighthouse</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: blue;
+      color: #0a1f44;
+    }
+    header {
+      position: relative;
+      text-align: center;
+      color: #ffffff;
+      height: 350px;
+      overflow: hidden;
+    }
+    header::before {
+      content: "";
+      background: url('lighthouse.jpg') no-repeat center center;
+      background-size: cover;
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      filter: brightness(0.5);
+      z-index: -1;
+    }
+    header .header-text {
+      position: relative;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #ffdd00;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    }
+    header p {
+      font-size: 1.5em;
+      margin-top: 10px;
+      font-style: italic;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .section-title {
+      color: #ffdd00;
+      font-size: 2em;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .card {
+      background-color: #0a1f44;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      color: #ffffff;
+    }
+    .members {
+      max-height: 400px;
+      overflow-y: auto;
+      padding-right: 10px;
+    }
+    .members li {
+      padding: 8px 0;
+      border-bottom: 1px solid #ffffff33;
+    }
+    .members li:hover {
+      color: #ffdd00;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #0a1f44;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      color: #ffdd00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-text">
+      <h1>The Lighthouse</h1>
+      <p>Matthew 5:16</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2 class="section-title">Vision</h2>
+      <p>"To impact our world by raising up a generation of prayerful, biblically grounded disciples who shine as lights in a darkened world."</p>
+    </div>
+
+    <div class="card">
+      <h2 class="section-title">Mission</h2>
+      <p>"To encourage a lifestyle of prayer and devotion to God's Word, making prayer and Bible study central to every believer's life."</p>
+    </div>
+
+    <div class="card">
+      <h2 class="section-title">Lighthouse Members & Provinces</h2>
+      <ul class="members">
+        <li>1. Igbon Joshua – LP67</li>
+        <li>2. Olayinka Issac – LP39</li>
+        <li>3. Nwaogu Asher – LP46</li>
+        <li>4. Salau Abisola – LP67</li>
+        <li>5. Ajayi Israel – LP39</li>
+        <li>6. Isaac Okwubuor – LP67</li>
+        <li>7. Rebecca Adedeji – LP46</li>
+        <li>8. Opeyemi Samson – LP46</li>
+        <li>9. Opeyemi Faithful – LP67</li>
+        <li>10. Moses Olatunji – LP48</li>
+        <li>11. Fadesola Evelyn – LP05</li>
+        <li>12. Samuel Precious – LP39</li>
+        <li>13. Folagbade Omotinuolawa – LP</li>
+        <li>14. Frank Stephanie – LP46</li>
+        <li>15. Favour Bassey – LP46</li>
+        <li>16. Alao Praise</li>
+        <li>17. Alao Favour</li>
+        <li>18. Ezeora Chiamaka – LP46</li>
+        <li>19. Osilaja Oluwatosin – LP05</li>
+        <li>20. Efe Umukoro – LP67</li>
+        <li>21. Sharon Oyindamola – LP48</li>
+        <li>22. Owolabi Comfort – LP46</li>
+        <li>23. Akinnola Eniola</li>
+        <li>24. Uchegbulam Kendra – Regional Head Quarters</li>
+        <li>25. Akorede Dorcas – LP48</li>
+        <li>26. Olanrewaju Precious – LP48</li>
+        <li>27. Divine</li>
+        <li>28. Victor</li>
+        <li>29. Akorede Emmanuel – LP39</li>
+        <li>30. Oludipe Elizabeth – LP39</li>
+        <li>31. Adebayo Marvelous – LP24</li>
+        <li>32. Egbuson Daniel – LP46</li>
+        <li>33. Anthony Cash – LP24</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    Shining as lights in our generation
+  </footer>
+</body>
+</html>
